@@ -1,37 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.spronta/images",
-  "description": "Upload, transform, and deliver images on a global CDN — directly from AI agents. 18 tools for managing projects, uploading images (URL or base64), creating transform presets, generating signed URLs, and monitoring usage.",
+  "name": "io.github.spronta/mcp",
+  "title": "Spronta",
+  "description": "Spronta is the site builder platform that works inside your coding agents. Preview, then publish.",
+  "version": "1.1.4",
+  "websiteUrl": "https://www.spronta.com/",
   "repository": {
     "url": "https://github.com/spronta/mcp",
     "source": "github"
   },
-  "version": "0.1.2",
-  "packages": [
+  "icons": [
     {
-      "registryType": "npm",
-      "identifier": "@spronta/mcp",
-      "version": "0.1.2",
-      "transport": {
-        "type": "stdio"
-      },
-      "environment_variables": [
-        {
-          "name": "SPRONTA_API_KEY",
-          "description": "Your Spronta project API key (required)",
-          "required": true
-        },
-        {
-          "name": "SPRONTA_PROJECT_ID",
-          "description": "Default project ID (optional, can be passed per-tool)",
-          "required": false
-        },
-        {
-          "name": "SPRONTA_API_URL",
-          "description": "API base URL (default: https://app.spronta.com/api)",
-          "required": false
-        }
+      "src": "https://app.spronta.com/brand/spronta-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.spronta.com/mcp"
     }
   ]
 }
