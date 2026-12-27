@@ -1,5 +1,7 @@
 # Spronta MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spronta-mcp-ee91a4c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spronta-mcp-ee91a4c3)
+
 [Spronta](https://www.spronta.com/) is the site builder platform that works inside your coding agents. Describe a page, edit the site files and CMS content together, then review a private preview before you publish. Spronta hosts the site and tracks what visitors do after launch.
 
 [Connect your coding agent](https://www.spronta.com/docs/connect-mcp/) · [Explore the tools](https://www.spronta.com/docs/mcp-reference/) · [Watch a walkthrough](https://www.youtube.com/watch?v=QObc6EY96ag)
